@@ -1,8 +1,11 @@
 {
-  "name": "leetcode-utils",
+  "name": "@tomrm/leetcode-utils",
   "version": "1.0.0",
   "description": "utility library for fetching leetcode problems.",
-  "main": "index.ts",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "files": ["dist"],
+  "types": "./dist/index.d.ts",
   "repository": "git@github.com:Tomrm18/leetcode-utils.git",
   "author": "Tom Maguire <Tomrmx18@gmail.com>",
   "license": "MIT",
@@ -15,6 +18,7 @@
     "vitest": "^4.1.9"
   },
   "scripts": {
-    "fetch-problems": "tsx scripts/fetchProblems.ts"
+    "fetch": "tsx scripts/fetchProblems.ts",
+    "build": "tsup && tsc --emitDeclarationOnly"
   }
 }

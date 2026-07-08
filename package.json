@@ -1,10 +1,12 @@
 {
   "name": "@tomrm/leetcode-utils",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "utility library for fetching leetcode problems.",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "types": "./dist/index.d.ts",
   "repository": "git@github.com:Tomrm18/leetcode-utils.git",
   "author": "Tom Maguire <Tomrmx18@gmail.com>",
